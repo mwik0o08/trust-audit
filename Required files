@@ -1,0 +1,32 @@
+trust-audit/
+├── README.md
+├── LICENSE
+├── .gitignore
+├── requirements.txt
+├── CONTRIBUTING.md
+├── src/
+│   ├── __init__.py
+│   ├── parser.py
+│   ├── reachability.py
+│   ├── scoring.py
+│   ├── report.py
+│   ├── scenarios.py
+│   ├── bus.py
+│   ├── agent.py
+│   ├── runner.py
+│   ├── cli.py
+│   └── defenses/
+│       ├── __init__.py
+│       ├── signer.py
+│       ├── sanitizer.py
+│       ├── scoper.py
+│       ├── human_gate.py
+│       └── anomaly.py
+├── scenarios/
+│   └── ticket_to_transfer.yaml
+├── examples/
+│   └── enterprise-4agent.yaml
+└── tests/
+    ├── __init__.py
+    ├── test_reachability.py
+    └── test_bus.py
