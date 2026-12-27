@@ -1,0 +1,18 @@
+File Content location
+README.md The big README from the "Yes please let's publish it today" message — replace <you> with your GitHub username
+src/parser.py "Both please" message, #1 Core Files: parser.py section
+src/reachability.py Same message, reachability.py section
+src/scoring.py "Both please" (second one) — scoring.py section
+src/report.py Same message — report.py section
+src/cli.py Same message — cli.py section
+src/scenarios.py "Yes please" — scenarios.py section
+src/bus.py "Yes go ahead" — bus.py section
+src/agent.py Same — agent.py section
+src/runner.py Same — runner.py section
+src/defenses/signer.py "Both please" (second one) — signer.py section
+src/defenses/sanitizer.py Same — sanitizer.py section
+src/defenses/scoper.py Same — scoper.py section
+src/defenses/human_gate.py Same — human_gate.py section
+src/defenses/anomaly.py Same — anomaly.py section
+scenarios/ticket_to_transfer.yaml "Yes please" — ticket_to_transfer.yaml section
+examples/enterprise-4agent.yaml "Both please" (first) — enterprise-4agent.yaml section
