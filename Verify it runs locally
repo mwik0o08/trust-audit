@@ -1,0 +1,13 @@
+cd trust-audit
+python -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+
+# Run the tests
+pytest tests/ -v
+
+# Run the static audit
+python cli.py scan examples/enterprise-4agent.yaml
+
+# Run a scenario
+python cli.py run scenarios/ticket_to_transfer.yaml --audit-first
