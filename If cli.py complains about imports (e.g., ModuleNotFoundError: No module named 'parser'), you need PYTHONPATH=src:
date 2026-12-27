@@ -1,0 +1,1 @@
+PYTHONPATH=src python cli.py scan examples/enterprise-4agent.yaml
